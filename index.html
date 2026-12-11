@@ -403,6 +403,114 @@
       .about-info { grid-template-columns: 1fr; }
       section { padding: 66px 0; }
     }
+  
+/* === 2026 portfolio art direction: editorial glass / kinetic studio === */
+:root {
+  --bg:#07110f; --bg-elevated:#0b1916; --surface:rgba(15,34,29,.82);
+  --border:rgba(192,226,211,.13); --border-hover:rgba(185,244,216,.42);
+  --text:#f2f7f2; --text-secondary:#bdcec4; --text-muted:#82978c;
+  --accent:#c5f36b; --accent-soft:rgba(197,243,107,.12);
+  --accent-glow:rgba(197,243,107,.25); --mint:#79e5bd;
+  --radius:22px; --max:1240px; --ease:cubic-bezier(.2,.8,.2,1);
+}
+html { scroll-padding-top:100px; }
+body {
+  background:
+    radial-gradient(ellipse at 8% 3%,rgba(45,112,88,.25),transparent 34%),
+    radial-gradient(ellipse at 92% 22%,rgba(89,121,79,.14),transparent 30%),
+    linear-gradient(180deg,#07110f 0%,#091512 48%,#07100e 100%);
+  letter-spacing:-.012em;
+}
+body::before {
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:-1; opacity:.16;
+  background-image:linear-gradient(rgba(210,240,220,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(210,240,220,.045) 1px,transparent 1px);
+  background-size:72px 72px; mask-image:linear-gradient(to bottom,black,transparent 78%);
+}
+.wrap { max-width:var(--max); }
+nav { background:rgba(5,15,12,.72); border-bottom-color:rgba(197,243,107,.12); }
+nav.scrolled { background:rgba(5,15,12,.94); }
+.logo { letter-spacing:-.06em; }
+.logo span,h1 em,h2 em,.section-label .num,.project-link,.founder-link,.track-link,.foot-inner strong { color:var(--accent); }
+.nav-cta { background:var(--accent); color:#10190d; box-shadow:0 0 28px rgba(197,243,107,.16); }
+.hero { padding-top:calc(var(--nav-h) + 112px); padding-bottom:112px; position:relative; isolation:isolate; }
+.hero::after {
+  content:""; position:absolute; width:min(46vw,600px); aspect-ratio:1; right:-8%; top:8%;
+  border:1px solid rgba(197,243,107,.13); border-radius:50%; box-shadow:0 0 0 48px rgba(197,243,107,.025),0 0 0 96px rgba(197,243,107,.018);
+  z-index:-1; animation:orbit-breathe 12s ease-in-out infinite alternate; pointer-events:none;
+}
+@keyframes orbit-breathe { from{transform:translate3d(0,0,0) scale(.96)} to{transform:translate3d(-20px,18px,0) scale(1.04)} }
+h1 { font-size:clamp(3.3rem,8vw,6.8rem); letter-spacing:-.065em; line-height:.98; max-width:980px; }
+h2 { letter-spacing:-.055em; font-size:clamp(2.1rem,5vw,3.5rem); }
+.hero-lead { max-width:700px; font-size:clamp(1.05rem,1.6vw,1.25rem); }
+.btn { transition:transform .45s var(--ease),box-shadow .45s var(--ease),background .3s; }
+.btn-primary,.cta-btn { background:var(--accent); color:#10190d; box-shadow:0 12px 38px rgba(197,243,107,.17); }
+.btn-primary:hover,.cta-btn:hover { box-shadow:0 18px 46px rgba(197,243,107,.28); }
+.hero-stats,.project-card,.founder-card,.svc-card,.ap-card,.track-card,.c-stat,.cred-card,.cg,.cb,.aic,.c-link,.contact-cta-box {
+  background:linear-gradient(145deg,rgba(22,47,39,.82),rgba(9,23,19,.88));
+  border-color:rgba(192,226,211,.13); border-radius:20px;
+  backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
+}
+.h-stat { background:rgba(12,28,23,.82); }
+section { padding:clamp(76px,9vw,124px) 0; border-bottom-color:rgba(192,226,211,.1); }
+.section-label { margin-bottom:20px; }
+.section-desc,.contrib-lede { max-width:720px; }
+.project-grid { gap:22px; }
+.project-card { overflow:hidden; box-shadow:0 18px 54px rgba(0,0,0,.16); }
+.project-card:hover,.founder-card:hover,.svc-card:hover { transform:translateY(-9px); border-color:rgba(197,243,107,.5); box-shadow:0 28px 70px rgba(0,0,0,.28),0 0 34px rgba(197,243,107,.06); }
+.preview-wrap { aspect-ratio:16/10; background:linear-gradient(135deg,#102a21,#091511); }
+.preview-wrap::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(135deg,rgba(197,243,107,.08),transparent 45%,rgba(90,190,151,.08)); }
+.preview-badge { background:var(--accent); color:#10190d; }
+.project-body { padding:24px; }
+.project-title,.founder-title,.svc-title,.ap-title { letter-spacing:-.035em; }
+.track-head { background:rgba(7,20,16,.68); }
+.about-photo { border-radius:24px; box-shadow:0 28px 70px rgba(0,0,0,.3); }
+.c-link:hover { border-color:var(--accent); box-shadow:0 12px 32px rgba(0,0,0,.2); }
+.reveal { transform:translateY(34px); transition:opacity .85s var(--ease),transform .85s var(--ease); }
+.visible { transform:translateY(0); }
+::selection { background:var(--accent); color:#07110f; }
+#progress { background:linear-gradient(90deg,var(--mint),var(--accent)); box-shadow:0 0 14px rgba(197,243,107,.45); height:3px; }
+.showcase-section { position:relative; overflow:hidden; }
+.showcase-intro { display:flex; align-items:end; justify-content:space-between; gap:30px; margin-bottom:38px; }
+.showcase-intro .section-desc { margin:0; }
+.showcase-kicker { color:var(--accent); font-size:.72rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; margin-bottom:12px; }
+.showcase-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.showcase-card {
+  position:relative; min-height:330px; display:flex; flex-direction:column; justify-content:space-between;
+  padding:24px; overflow:hidden; border:1px solid rgba(192,226,211,.14); border-radius:22px;
+  background:linear-gradient(145deg,rgba(20,45,36,.88),rgba(8,22,18,.94));
+  transition:transform .65s var(--ease),border-color .4s,box-shadow .5s;
+  transform-style:preserve-3d; isolation:isolate;
+}
+.showcase-card::before {
+  content:""; position:absolute; inset:0; z-index:-1; opacity:.8;
+  background:radial-gradient(circle at 85% 12%,var(--card-glow,rgba(197,243,107,.17)),transparent 42%);
+  transition:opacity .5s,transform .8s var(--ease);
+}
+.showcase-card::after {
+  content:""; position:absolute; width:210px; height:210px; right:-82px; bottom:-105px;
+  border:1px solid rgba(197,243,107,.18); border-radius:50%; box-shadow:0 0 0 24px rgba(197,243,107,.025),0 0 0 48px rgba(197,243,107,.02);
+  transition:transform .8s var(--ease); z-index:-1;
+}
+.showcase-card:hover { transform:translateY(-8px); border-color:rgba(197,243,107,.48); box-shadow:0 30px 75px rgba(0,0,0,.28); }
+.showcase-card:hover::after { transform:scale(1.2) translate(-8px,-8px); }
+.showcase-card:hover::before { opacity:1; transform:scale(1.15); }
+.showcase-top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.showcase-index { color:var(--accent); font-size:.72rem; font-weight:700; letter-spacing:.12em; }
+.showcase-status { padding:6px 10px; border:1px solid rgba(197,243,107,.2); border-radius:99px; color:#c9d8ce; font-size:.65rem; text-transform:uppercase; letter-spacing:.09em; }
+.showcase-art { display:grid; place-items:center; min-height:125px; margin:20px 0; border:1px dashed rgba(197,243,107,.22); border-radius:15px; background:rgba(197,243,107,.025); color:rgba(220,241,224,.58); font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; }
+.showcase-art span { display:flex; align-items:center; gap:10px; }
+.showcase-art b { font-size:2.2rem; font-weight:400; color:var(--accent); }
+.showcase-title { font-family:Fraunces,Georgia,serif; font-size:1.45rem; line-height:1.15; margin-bottom:9px; }
+.showcase-copy { color:var(--text-secondary); font-size:.88rem; line-height:1.65; max-width:36ch; }
+.showcase-bottom { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:22px; }
+.showcase-type { color:var(--text-muted); font-size:.7rem; text-transform:uppercase; letter-spacing:.1em; }
+.showcase-link { color:var(--accent); font-size:.8rem; font-weight:700; }
+.showcase-link:hover { text-decoration:underline; text-underline-offset:4px; }
+.showcase-note { color:var(--text-muted); font-size:.8rem; margin-top:22px; }
+@media(max-width:900px){.showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.showcase-intro{display:block}}
+@media(max-width:600px){.hero{padding-top:calc(var(--nav-h) + 76px)}.hero::after{width:70vw;right:-25%;top:18%}.showcase-grid{grid-template-columns:1fr}.showcase-card{min-height:290px}.showcase-art{min-height:105px}.showcase-intro{margin-bottom:26px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
   </style>
 </head>
 <body>
@@ -507,6 +615,76 @@
   </section>
 
   <!-- FOUNDER (humanized) -->
+
+  <section id="showcase" class="showcase-section">
+    <div class="wrap">
+      <div class="showcase-intro reveal">
+        <div>
+          <div class="showcase-kicker">Selected builds · Open workbench</div>
+          <h2>More than <em>the headline.</em></h2>
+          <p class="section-desc">A growing archive of products, platforms, and experiments. The visual slots are intentionally ready for screenshots, walkthroughs, and case studies as each story is documented.</p>
+        </div>
+      </div>
+      <div class="showcase-grid">
+        <article class="showcase-card reveal" style="--card-glow:rgba(95,220,170,.2)">
+          <div class="showcase-top"><span class="showcase-index">BUILD / 01</span><span class="showcase-status">Preview slot</span></div>
+          <div class="showcase-art"><span><b>▤</b> App screenshot / walkthrough</span></div>
+          <div><h3 class="showcase-title">Wisdom Tower Academy · Android</h3><p class="showcase-copy">A mobile learning ecosystem for structured study, exam preparation, and student tools.</p></div>
+          <div class="showcase-bottom"><span class="showcase-type">Android · EdTech</span><a class="showcase-link" href="https://github.com/hiyabteklu/Wisdom-tower-academy-app" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
+        </article>
+        <article class="showcase-card reveal" style="--card-glow:rgba(180,204,255,.18)">
+          <div class="showcase-top"><span class="showcase-index">BUILD / 02</span><span class="showcase-status">Preview slot</span></div>
+          <div class="showcase-art"><span><b>✳</b> Editor / template gallery</span></div>
+          <div><h3 class="showcase-title">Wisdom Tower Post Maker</h3><p class="showcase-copy">A content production workspace for consistent branded educational posts and reusable visual systems.</p></div>
+          <div class="showcase-bottom"><span class="showcase-type">Android · Creative tools</span><a class="showcase-link" href="https://github.com/hiyabteklu/Wisdom-tower-post-maker-app" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
+        </article>
+        <article class="showcase-card reveal" style="--card-glow:rgba(255,190,120,.16)">
+          <div class="showcase-top"><span class="showcase-index">BUILD / 03</span><span class="showcase-status">Preview slot</span></div>
+          <div class="showcase-art"><span><b>⌘</b> Question interface / sample</span></div>
+          <div><h3 class="showcase-title">Question Bank</h3><p class="showcase-copy">A structured repository and production workflow for transcribed, solved, and quality-checked exam material.</p></div>
+          <div class="showcase-bottom"><span class="showcase-type">Knowledge systems</span><a class="showcase-link" href="https://github.com/hiyabteklu/question-bank" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
+        </article>
+        <article class="showcase-card reveal" style="--card-glow:rgba(197,243,107,.16)">
+          <div class="showcase-top"><span class="showcase-index">BUILD / 04</span><span class="showcase-status">Preview slot</span></div>
+          <div class="showcase-art"><span><b>⌁</b> Product / dashboard view</span></div>
+          <div><h3 class="showcase-title">FT Agritech Solutions</h3><p class="showcase-copy">An agritech venture exploring practical technology, intelligent systems, and tools for agricultural resilience.</p></div>
+          <div class="showcase-bottom"><span class="showcase-type">Startup · Agritech</span><a class="showcase-link" href="https://ft-agri-tech.systems/" target="_blank" rel="noopener noreferrer">Live platform ↗</a></div>
+        </article>
+        <article class="showcase-card reveal" style="--card-glow:rgba(110,190,255,.18)">
+          <div class="showcase-top"><span class="showcase-index">BUILD / 05</span><span class="showcase-status">Preview slot</span></div>
+          <div class="showcase-art"><span><b>◈</b> Brand system / web preview</span></div>
+          <div><h3 class="showcase-title">Wisdom Tower Brand Kit</h3><p class="showcase-copy">A shared visual and communication system supporting a family of education and digital products.</p></div>
+          <div class="showcase-bottom"><span class="showcase-type">Brand systems</span><a class="showcase-link" href="https://github.com/hiyabteklu/wisdom-tower-brand-kit" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
+        </article>
+        <article class="showcase-card reveal" style="--card-glow:rgba(255,155,160,.15)">
+          <div class="showcase-top"><span class="showcase-index">BUILD / 06</span><span class="showcase-status">Preview slot</span></div>
+          <div class="showcase-art"><span><b>⌘</b> Web app / interface capture</span></div>
+          <div><h3 class="showcase-title">Wisdom Tower Academy · Web</h3><p class="showcase-copy">The web presence for an education platform built around accessible learning resources and student support.</p></div>
+          <div class="showcase-bottom"><span class="showcase-type">Web · EdTech</span><a class="showcase-link" href="https://github.com/hiyabteklu/Wisdom-tower-academy-web" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
+        </article>
+        <article class="showcase-card reveal" style="--card-glow:rgba(140,230,190,.16)">
+          <div class="showcase-top"><span class="showcase-index">BUILD / 07</span><span class="showcase-status">Preview slot</span></div>
+          <div class="showcase-art"><span><b>⌁</b> Product screen / workflow</span></div>
+          <div><h3 class="showcase-title">FT Agritech · Mobile</h3><p class="showcase-copy">A companion application project within the broader FT Agritech product direction.</p></div>
+          <div class="showcase-bottom"><span class="showcase-type">Android · Agritech</span><a class="showcase-link" href="https://github.com/hiyabteklu/ft-agri-tech-app" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
+        </article>
+        <article class="showcase-card reveal" style="--card-glow:rgba(205,170,255,.17)">
+          <div class="showcase-top"><span class="showcase-index">BUILD / 08</span><span class="showcase-status">Preview slot</span></div>
+          <div class="showcase-art"><span><b>✳</b> Interface / learning flow</span></div>
+          <div><h3 class="showcase-title">Muday Tutoring</h3><p class="showcase-copy">A tutoring and learning-support project, ready for a product overview and interface showcase.</p></div>
+          <div class="showcase-bottom"><span class="showcase-type">Education · Platform</span><a class="showcase-link" href="https://github.com/hiyabteklu/Muday-tutoring" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
+        </article>
+        <article class="showcase-card reveal" style="--card-glow:rgba(255,205,135,.15)">
+          <div class="showcase-top"><span class="showcase-index">BUILD / 09</span><span class="showcase-status">Preview slot</span></div>
+          <div class="showcase-art"><span><b>◌</b> Brand / product story</span></div>
+          <div><h3 class="showcase-title">Wisdom Tower Digital</h3><p class="showcase-copy">A digital services platform bringing technology, design, writing, and strategy into one coordinated offer.</p></div>
+          <div class="showcase-bottom"><span class="showcase-type">Digital services</span><a class="showcase-link" href="https://wisdomtower.tech" target="_blank" rel="noopener noreferrer">Live platform ↗</a></div>
+        </article>
+      </div>
+      <p class="showcase-note">The framed areas are deliberate media placeholders, not claims of finished case-study photography. Replace them with real product captures when ready.</p>
+    </div>
+  </section>
+
   <section id="founder">
     <div class="wrap">
       <div class="section-label reveal"><span class="num">02</span><span class="line"></span></div>
